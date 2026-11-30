@@ -184,7 +184,7 @@ button { font: inherit; cursor: pointer }
 
     const body = [], sigs = {};
     for (let w = 0; w < 8; w++) {
-      body.push([{ content: w === 7 ? "INHAALWEEK" : "WEEK " + (w + 1), styles: { fillColor: GREY } }, ...[1, 2, 3, 4].map(() => ({ content: "", styles: { fillColor: GREY } }))]);
+      body.push([{ content: "WEEK " + (w + 1), styles: { fillColor: GREY } }, ...[1, 2, 3, 4].map(() => ({ content: "", styles: { fillColor: GREY } }))]);
       for (let k = 0; k < 3; k++) {
         const i = w * 3 + k, d = dagen[i] || {};
         if (!d.datum && dagen.slice(i + 1).some((x) => x && x.datum && x.datum <= new Date().toISOString().slice(0, 10))) continue;
@@ -263,7 +263,7 @@ button { font: inherit; cursor: pointer }
     const box = $("weeks"); box.textContent = "";
     for (let w = 0; w < 8; w++) {
       const sec = document.createElement("section"); sec.className = "week";
-      const h2 = document.createElement("h2"); h2.textContent = w === 7 ? "Inhaalweek" : "Week " + (w + 1); sec.appendChild(h2);
+      const h2 = document.createElement("h2"); h2.textContent = "Week " + (w + 1); sec.appendChild(h2);
       const list = document.createElement("div"); list.className = "days"; sec.appendChild(list);
       for (let k = 0; k < 3; k++) {
         const i = w * 3 + k;
