@@ -9,7 +9,7 @@ const TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TO
 const N = 24;
 const KEY = 'stage:sig';
 
-// Index 0-2 = week 1, 3-5 = week 2, ... 18-20 = week 7, 21-23 = inhaalweek (7-9 december).
+// Index 0-2 = week 1, 3-5 = week 2, ... 18-20 = week 7, 21-23 = week 8 (30 november - 2 december; vroegere inhaalweek).
 const DAYS = {
   0: { datum: '2026-10-07', start: '09:00', einde: '17:00', taken: 'Eerste stagedag: kennismaking met het marketingteam en de werking van de afdeling; eerste brochures nagelezen.' },
   3: { datum: '2026-10-12', start: '09:00', einde: '17:00', taken: 'Brochures nagelezen en gecontroleerd; zo een beter beeld gekregen van de opleidingen van AMS.' },
@@ -29,9 +29,9 @@ const DAYS = {
   18: { datum: '2026-11-23', start: '09:00', einde: '17:00', taken: 'Eerste analyse van de website gemaakt voor Els en Gwen; naamkaartjes uit de plastic houders gehaald voor Margo; goodiebags gevuld voor Els; brochures afgedrukt en in kaftjes gestoken; jobs en bedrijven aan contacten toegevoegd in Odoo voor Tanée.' },
   19: { datum: '2026-11-24', start: '09:00', einde: '17:00', taken: 'Gewerkt in Odoo voor Tanée; Excel met LinkedIn-posts verbeterd voor Margo; maandelijkse krantje met persclippings van AMS gemaakt voor Tanée; kleine taken voor Gwen, zoals goede foto\'s kiezen.' },
   20: { datum: '2026-11-25', start: '09:00', einde: '17:00', taken: 'Foto\'s gekozen voor Gwen; naamkaartjes opgehaald in de Begijnenstraat, in de badges gestoken en alfabetisch gesorteerd voor Margo; leverancier gebeld over een ontbrekend item uit de goodiebags voor Els; Rilke geholpen met het klaarzetten voor de openhouse.' },
-  21: { datum: '2026-12-07', start: '09:00', einde: '17:00', taken: '' },
-  22: { datum: '2026-12-08', start: '09:00', einde: '17:00', taken: '' },
-  23: { datum: '2026-12-09', start: '09:00', einde: '17:00', taken: '' },
+  21: { datum: '2026-11-30', start: '09:00', einde: '17:00', taken: 'Overzicht van de mailflow gemaakt; visuals opgezocht en in Canva in elkaar gestoken met Gwen.' },
+  22: { datum: '2026-12-01', start: '09:00', einde: '17:00', taken: '' },
+  23: { datum: '2026-12-02', start: '09:00', einde: '17:00', taken: '' },
 };
 
 async function redis(...cmds) {
