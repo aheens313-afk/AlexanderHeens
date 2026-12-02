@@ -31,7 +31,7 @@ const DAYS = {
   20: { datum: '2026-11-25', start: '09:00', einde: '17:00', taken: 'Foto\'s gekozen voor Gwen; naamkaartjes opgehaald in de Begijnenstraat, in de badges gestoken en alfabetisch gesorteerd voor Margo; leverancier gebeld over een ontbrekend item uit de goodiebags voor Els; Rilke geholpen met het klaarzetten voor de openhouse.' },
   21: { datum: '2026-11-30', start: '09:00', einde: '17:00', taken: 'Overzicht van de mailflow gemaakt; visuals opgezocht en in Canva in elkaar gestoken met Gwen.' },
   22: { datum: '2026-12-01', start: '09:00', einde: '17:00', taken: 'Visuals gemaakt voor Gwen; eindevaluatie met Stéphanie en mevrouw Pairon; klachtenmail geschreven voor Els over de fluostiften uit de goodiebags die niet werkten.' },
-  23: { datum: '2026-12-02', start: '09:00', einde: '17:00', taken: '' },
+  23: { datum: '2026-12-02', start: '09:00', einde: '17:00', taken: 'Verder gewerkt aan de visuals voor Gwen en ze in verschillende formaten gezet; documenten van mijn AMS-pc in de online map gezet voor Luc van ICT; lokaal 110 leeggemaakt en de overgebleven spullen van de goodiebags opgeruimd voor Tanée.' },
 };
 
 async function redis(...cmds) {
